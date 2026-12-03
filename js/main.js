@@ -1,8 +1,19 @@
-// Sellect the hamburger button and the navigation menu
-const menuToggle = document.querySelector('.menu-toggle');
-const mainNav = document.querySelector('.main-nav');
+document.addEventListener("DOMContentLoaded", () => {
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mainNav = document.querySelector('.main-nav');
+    const navLinks = document.querySelectorAll('.main-nav a');
 
-// When the hamburger button is clicked, toggle the 'active' class on the navigation menu
-menuToggle.addEventListener('click', () => {
-    mainNav.classList.toggle('nav-active');
+    if (menuToggle && mainNav) {
+        // Toggle menu open/close
+        menuToggle.addEventListener('click', () => {
+            mainNav.classList.toggle('nav-active');
+        });
+
+        // Close menu when a link is clicked
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mainNav.classList.remove('nav-active');
+            });
+        });
+    }
 });

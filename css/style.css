@@ -31,6 +31,10 @@ body {
     line-height: 1.6; /* Makes text easier to read */
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 /* Removes the underline from all links by default */
 a {
     text-decoration: none;
