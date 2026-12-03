@@ -3,12 +3,12 @@
 <html lang="en">
 
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial=scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial=scale=1.0">
 
-<title>Share the Love Charity Organisation</title>
+    <title>Share the Love Charity Organisation</title>
 
-<link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
@@ -24,46 +24,194 @@
         <button class="menu-toggle" aria-label="Open Menu">&#9776;</button>
 
 
-      <!-- The Navigation Menu -->  
+        <!-- The Navigation Menu -->
 
-      <nav class="main-nav">
-        <ul>
-          <li><a href="#about">About</a></li>
-           <li><a href="#events">Events</a></li>
-          <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-      <!-- The Donate Button -->
-      <a href="#donate" class="btn-donate">Sponsor a child</a>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <!-- The Donate Button -->
+        <a href="#donate" class="btn-donate">Sponsor a child</a>
 
     </header>
 
     <!-- 2. MAIN CONTENT SECTION -->
-     <main> 
+    <main>
         <!-- The Hero Section -->
         <section class="hero">
             <div class="hero-content">
-                <h1>Epowering the next Generation</h1>
+                <h1>Empowering the next Generation</h1>
                 <p> We bring hope, joy, and opportunities to the children of our
                     community. Through events, donations, and love.</p>
             </div>
         </section>
 
-        <!-- Placeholder for the About Section (We will build this next) -->
-         <section id="about" class="section-padding">
-            <h2>About Us</h2>
-            <p>Content comming soon...</p>
-         </section>
+        <!-- ABOUT SECTION -->
+        <section id="about" class="section-padding about-section">
+            <div class="container">
+                <h2>Who We Are</h2>
+                <p class="section-subtitle">Share the Love Organisation NPC is dedicated to uplifting the children of
+                    our community through care, events, and sustainable support.</p>
 
-         <!-- 3. FOOTER SECTION -->
-    <footer class="site-footer">
-        <p>&copy; 2024 Share the Love Organisation NPC. All rights reserved.</p>
-    </footer>
+                <div class="about-grid">
+                    <!-- Card 1 -->
+                    <div class="about-card">
+                        <div class="icon-circle" style="background-color: var(--brand-teal);">-</div>
+                        <h3>Community First</h3>
+                        <p>We believe in the power of neighbors helping neighbors. Every event we host is designed to
+                            bring our community closer together.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="about-card">
+                        <div class="icon-circle" style="background-color: var(--brand-orange);">-</div>
+                        <h3>Joy for Kids</h3>
+                        <p>From holiday parties to school supplies, we ensure every child feels seen, valued, and
+                            celebrated.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="about-card">
+                        <div class="icon-circle" style="background-color: var(--brand-purple);">-</div>
+                        <h3>Lasting Impact</h3>
+                        <p>We don't just give handouts; we create programs that build confidence and skills for the
+                            future.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EVENTS SECTION -->
+        <section id="events" class="section-padding events-section">
+            <div class="container">
+                <h2>Upcoming Events</h2>
+                <p class="section-subtitle">Come join us! Every event is an opportunity to share love and make a
+                    difference.</p>
+
+                <div class="events-grid">
+                    <!-- Event Card 1 -->
+                    <div class="event-card">
+                        <div class="event-date">
+                            <span class="month">DEC</span>
+                            <span class="day">15</span>
+                        </div>
+                        <div class="event-info">
+                            <h3>Annual Toy Drive</h3>
+                            <p>Help us collect and distribute toys to over 200 children in our community.</p>
+                        </div>
+                    </div>
+
+                    <!-- Event Card 2 -->
+                    <div class="event-card">
+                        <div class="event-date">
+                            <span class="month">JAN</span>
+                            <span class="day">10</span>
+                        </div>
+                        <div class="event-info">
+                            <h3>Back-to-School Picnic</h3>
+                            <p>A fun day of games, food, and handing out school supplies for the new year.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DONATION SECTION (The most important part for the client) -->
+        <section id="donate" class="section-padding donate-section">
+            <div class="container donate-container">
+                <div class="donate-content">
+                    <h2>Make a Difference Today</h2>
+                    <p>Your donation, no matter the size, helps us create magical moments for children in our community.
+                        Every Rand counts.</p>
+                    <ul class="donate-list">
+                        <li>✅ R100 buys school supplies for a child</li>
+                        <li>✅ R250 feeds a family at our next event</li>
+                        <li>✅ R500 sponsors a child's holiday gift</li>
+                    </ul>
+                    <!-- This button will link to PayFast later. For now, it's a placeholder -->
+                    <a href="#" class="btn-donate-large">Donate via PayFast / SnapScan</a>
+                    <p class="donate-note">* Secure payments. You will be redirected to our payment partner.</p>
+                </div>
+                <div class="donate-image">
+                    <!-- We will use a placeholder image for the demo -->
+                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=1000&auto=format&fit=crop"
+                        alt="Children smiling">
+                </div>
+            </div>
+        </section>
+
+        <!-- GALLERY SECTION -->
+        <section id="gallery" class="section-padding gallery-section">
+            <div class="container">
+                <h2>Our Gallery</h2>
+                <p class="section-subtitle">Moments of joy, laughter, and community from our past events.</p>
+
+                <!-- CSS Grid will handle this perfectly -->
+                <div class="gallery-grid">
+                    <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?q=80&w=800&auto=format&fit=crop"
+                        alt="Kids playing">
+                    <img src="https://images.unsplash.com/photo-1542810634-71277d95dcbb?q=80&w=800&auto=format&fit=crop"
+                        alt="Community event">
+                    <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?q=80&w=800&auto=format&fit=crop"
+                        alt="Children smiling">
+                    <img src="https://images.unsplash.com/photo-1593113589914-07599018dd2a?q=80&w=800&auto=format&fit=crop"
+                        alt="Volunteers">
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section-padding contact-section">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p>Want to volunteer, sponsor an event, or just say hello? We'd love to hear from you.</p>
+
+                    <div class="info-item">
+                        <span>📍</span>
+                        <p>1234 Community Road, Tembisa, South Africa</p>
+                    </div>
+                    <div class="info-item">
+                        <span>📧</span>
+                        <p>hello@sharethelove.org.za</p>
+                    </div>
+                    <div class="info-item">
+                        <span>📞</span>
+                        <p>+27 12 345 6789</p>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <!-- NOTE: We will make this form actually work in a later step. For now, it's just the design -->
+                    <form action="#">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" placeholder="John Nkale" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" placeholder="How can we help?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. FOOTER SECTION -->
+        <footer class="site-footer">
+            <p>&copy; 2024 Share the Love Organisation NPC. All rights reserved.</p>
+        </footer>
 
 
-     </main>
-     <!-- Link to the JavaScript file -->
-     <script src="js/main.js"></script>
+    </main>
+    <!-- Link to the JavaScript file -->
+    <script src="js/main.js"></script>
 
 </body>
