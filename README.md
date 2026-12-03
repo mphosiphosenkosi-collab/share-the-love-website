@@ -1,6 +1,6 @@
 # Share the Love Organisation NPC - Website Template
 
-A fully responsive, single-page website template built for a South African NPC focused on community and child welfare. 
+A fully responsive, single-page website template built for a South African NPC focused on community and child welfare.
 
 ## 🚀 Tech Stack
 
