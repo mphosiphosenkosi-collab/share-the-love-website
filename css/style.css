@@ -155,3 +155,74 @@ ul {
     padding: 30px;
     margin-top: 50px;
 }
+
+/* =========================================
+   7. RESPONSIVE DESIGN (Mobile)
+   ========================================= */
+@media (max-width: 768px) {
+    
+    /* 1. Hide the hamburger button on desktop (we only want it on mobile) */
+    .menu-toggle {
+        display: none; /* We will set this to block later in the media query */
+    }
+
+    /* Wait, we need the button to show on mobile. Let's fix that. */
+    .site-header {
+        flex-wrap: wrap; /* Allows the menu to drop down below the logo */
+    }
+
+    .menu-toggle {
+        display: block; /* Show the hamburger on mobile */
+        background: none;
+        border: none;
+        font-size: 2rem;
+        color: var(--brand-teal);
+        cursor: pointer;
+    }
+
+    /* 2. Style the Navigation to be a hidden dropdown */
+    .main-nav {
+        display: none; /* Hide it by default on mobile */
+        width: 100%;
+        background-color: var(--bg-white);
+        position: absolute;
+        top: 100%; /* Pushes it right below the header */
+        left: 0;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+        padding: 20px 0;
+    }
+
+    /* 3. When JS adds the 'nav-active' class, show the menu! */
+    .main-nav.nav-active {
+        display: block;
+    }
+
+    /* 4. Make the links stack vertically */
+    .main-nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    /* 5. Fix the Hero text for small screens */
+    .hero h1 {
+        font-size: 2.2rem; /* Smaller text so it fits */
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+
+    /* 6. Make the donate button smaller on mobile */
+    .btn-donate {
+        padding: 10px 15px;
+        font-size: 0.9rem;
+    }
+}
+
+/* Hide hamburger on Desktop screens (larger than 768px) */
+@media (min-width: 769px) {
+    .menu-toggle {
+        display: none;
+    }
+}
