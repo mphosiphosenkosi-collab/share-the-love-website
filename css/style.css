@@ -116,9 +116,24 @@ ul {
    5. HERO SECTION
    ========================================= */
 .hero {
-    /* We use a soft gradient of our teal color so the white text pops */
+    /* 1. THE FALLBACK: This gradient shows up instantly while the image loads, or if the image fails entirely */
     background: linear-gradient(135deg, rgba(26, 158, 158, 0.9), rgba(123, 75, 159, 0.8));
-    height: 80vh; /* 80% of the screen height */
+    
+    /* 2. THE IMAGE: We layer the image ON TOP of the gradient using the URL */
+    background-image: 
+        linear-gradient(135deg, rgba(26, 158, 158, 0.85), rgba(123, 75, 159, 0.85)), /* The color overlay (85% opacity) */
+        url('../assets/images/hero-bg.jpg'); /* The actual photo */
+        
+    /* 3. THE FIT: Make the image cover the whole area without stretching weirdly */
+    background-size: cover;
+    
+    /* 4. THE POSITION: Center the image */
+    background-position: center;
+    
+    /* 5. THE BEHAVIOR: Keep the image fixed so the text scrolls over it (Parallax effect) */
+    background-attachment: fixed;
+    
+    height: 80vh;
     display: flex;
     align-items: center;
     justify-content: center;
