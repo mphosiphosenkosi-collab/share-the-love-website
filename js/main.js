@@ -55,7 +55,28 @@ document.addEventListener("DOMContentLoaded", () => {
 
     revealElements.forEach(el => revealObserver.observe(el));
 
-    
+        // --- DONATION TIER SELECTION ---
+    const tiers = document.querySelectorAll('.tier');
+    const donateBtn = document.getElementById('donateBtn');
+
+    tiers.forEach(tier => {
+        tier.addEventListener('click', () => {
+            // Remove 'active' from all tiers
+            tiers.forEach(t => t.classList.remove('active'));
+            // Add 'active' to the clicked one
+            tier.classList.add('active');
+
+            // Update the main button text
+            const amount = tier.getAttribute('data-amount');
+            const impact = tier.querySelector('.tier-impact').textContent;
+
+            if (amount === 'custom') {
+                donateBtn.innerHTML = 'Donate Custom Amount <i class="fa-solid fa-heart"></i>';
+            } else {
+                donateBtn.innerHTML = `Donate R${amount} Now <i class="fa-solid fa-heart"></i>`;
+            }
+        });
+    });
 
         // --- GALLERY LIGHTBOX ---
     const galleryItems = document.querySelectorAll('.gallery-item');

@@ -197,26 +197,82 @@
             </div>
         </section>
 
-        <!-- DONATION SECTION (The most important part for the client) -->
+        <!-- DONATION SECTION (Upgraded) -->
         <section id="donate" class="section-padding donate-section">
             <div class="container donate-container">
-                <div class="donate-content">
-                    <h2>Make a Difference Today</h2>
-                    <p>Your donation, no matter the size, helps us create magical moments for children in our community.
-                        Every Rand counts.</p>
-                    <ul class="donate-list">
-                        <li>✅ R100 buys school supplies for a child</li>
-                        <li>✅ R250 feeds a family at our next event</li>
-                        <li>✅ R500 sponsors a child's holiday gift</li>
-                    </ul>
-                    <!-- This button will link to PayFast later. For now, it's a placeholder -->
-                    <a href="#" class="btn-donate-large">Donate via PayFast / SnapScan</a>
-                    <p class="donate-note">* Secure payments. You will be redirected to our payment partner.</p>
+
+                <!-- Left Side: Emotional Image + Impact Badge -->
+                <div class="donate-visual reveal">
+                    <img src="assets/images/image-1.jpg"
+                        alt="Child smiling">
+                    <!-- Floating trust badge -->
+                    <div class="donate-badge">
+                        <i class="fa-solid fa-shield-heart"></i>
+                        <div>
+                            <strong>100% Secure</strong>
+                            <span>Powered by PayFast</span>
+                        </div>
+                    </div>
                 </div>
-                <div class="donate-image">
-                    <!-- We will use a placeholder image for the demo -->
-                    <img src="assets/images/image-1.jpg" alt="Children smiling">
+
+                <!-- Right Side: The Ask -->
+                <div class="donate-content reveal">
+                    <span class="section-tag" style="color: var(--brand-yellow);">Make a Difference</span>
+                    <h2>Your Generosity <span class="text-yellow">Changes Lives</span></h2>
+                    <p class="donate-lead">Every Rand you give goes directly toward creating magical moments for
+                        children who need it most. Choose an amount below and see the impact you'll make.</p>
+
+                    <!-- Donation Tiers -->
+                    <div class="donation-tiers">
+                        <button class="tier" data-amount="100">
+                            <span class="tier-amount">R100</span>
+                            <span class="tier-impact">School supplies</span>
+                        </button>
+                        <button class="tier active" data-amount="250">
+                            <span class="tier-amount">R250</span>
+                            <span class="tier-impact">Feed a family</span>
+                        </button>
+                        <button class="tier" data-amount="500">
+                            <span class="tier-amount">R500</span>
+                            <span class="tier-impact">Holiday gift</span>
+                        </button>
+                        <button class="tier" data-amount="custom">
+                            <span class="tier-amount">Custom</span>
+                            <span class="tier-impact">Any amount</span>
+                        </button>
+                    </div>
+
+                    <!-- Transparency Bar -->
+                    <div class="transparency">
+                        <p class="transparency-title">Where your money goes:</p>
+                        <div class="bar-container">
+                            <div class="bar-label"><span>Children's Programs</span><span>70%</span></div>
+                            <div class="bar-track">
+                                <div class="bar-fill" style="width: 70%; background: var(--brand-teal);"></div>
+                            </div>
+                        </div>
+                        <div class="bar-container">
+                            <div class="bar-label"><span>Event Operations</span><span>20%</span></div>
+                            <div class="bar-track">
+                                <div class="bar-fill" style="width: 20%; background: var(--brand-orange);"></div>
+                            </div>
+                        </div>
+                        <div class="bar-container">
+                            <div class="bar-label"><span>Administration</span><span>10%</span></div>
+                            <div class="bar-track">
+                                <div class="bar-fill" style="width: 10%; background: var(--brand-purple);"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CTA -->
+                    <a href="#" class="btn-donate-large" id="donateBtn">
+                        Donate R250 Now <i class="fa-solid fa-heart"></i>
+                    </a>
+                    <p class="donate-note"><i class="fa-solid fa-lock"></i> Secure payment via PayFast or SnapScan. You
+                        will be redirected.</p>
                 </div>
+
             </div>
         </section>
 
@@ -234,39 +290,33 @@
                 <div class="gallery-grid">
                     <!-- We add a 'data-caption' so the lightbox can show text -->
                     <div class="gallery-item reveal" data-caption="-">
-                        <img src="assets/images/image-2.jpg"
-                            alt="Kids playing">
+                        <img src="assets/images/image-2.jpg" alt="Kids playing">
                         <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
                     </div>
 
                     <div class="gallery-item reveal" data-caption="Community Outreach Program">
-                        <img src="assets/images/image-4.jpg"
-                            alt="Community event">
+                        <img src="assets/images/image-4.jpg" alt="Community event">
                         <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
                     </div>
 
                     <div class="gallery-item reveal" data-caption="Smiles from our recent picnic">
-                        <img src="assets/images/image-5.jpg"
-                            alt="Children smiling">
+                        <img src="assets/images/image-5.jpg" alt="Children smiling">
                         <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
                     </div>
 
                     <div class="gallery-item reveal" data-caption="Our amazing volunteers">
-                        <img src="assets/images/image-7.jpg"
-                            alt="Volunteers">
+                        <img src="assets/images/image-7.jpg" alt="Volunteers">
                         <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
                     </div>
 
                     <!-- Added more images to show off the grid -->
                     <div class="gallery-item reveal" data-caption="Back to School Supplies">
-                        <img src="assets/images/image-11.jpg"
-                            alt="School supplies">
+                        <img src="assets/images/image-11.jpg" alt="School supplies">
                         <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
                     </div>
 
                     <div class="gallery-item reveal" data-caption="Weekend Sports Day">
-                        <img src="assets/images/image-10.jpg"
-                            alt="Sports day">
+                        <img src="assets/images/image-10.jpg" alt="Sports day">
                         <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
                     </div>
                 </div>
