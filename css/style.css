@@ -1496,6 +1496,11 @@ ul {
     .menu-toggle {
         display: flex;
     }
+        /* Make sure the nav container has enough space on tiny phones */
+    .nav-container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
 
     .main-nav {
         position: absolute;
