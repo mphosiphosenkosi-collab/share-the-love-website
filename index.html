@@ -15,30 +15,34 @@
 
 <body>
 
-    <!-- 1. HEADER SECTION -->
+    <!-- NAVIGATION -->
+    <header class="site-header" id="siteHeader">
+        <div class="container nav-container">
 
-    <header class="site-header">
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <img src="assets/images/FB_IMG_1795728005546.png" alt="Share the Love Organisation Logo">
+            </a>
 
-        <div class="logo">
-            <img src="assets/images/FB_IMG_1795728005546.png" alt="Share the Love Charity Organisation Logo">
+            <!-- Hamburger (mobile) -->
+            <button class="menu-toggle" aria-label="Open Menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#events" class="nav-link">Events</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <a href="#donate" class="btn-donate nav-donate-btn">Sponsor a Child</a>
+            </nav>
+
         </div>
-
-        <button class="menu-toggle" aria-label="Open Menu">&#9776;</button>
-
-
-        <!-- The Navigation Menu -->
-
-        <nav class="main-nav">
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#events">Events</a></li>
-                <li><a href="#gallery">Gallery</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-        <!-- The Donate Button -->
-        <a href="#donate" class="btn-donate">Sponsor a child</a>
-
     </header>
 
     <!-- 2. MAIN CONTENT SECTION -->
@@ -412,10 +416,19 @@
         <footer class="site-footer">
             <div class="container footer-grid">
 
-                <!-- Column 1: Brand & Mission -->
+                <!-- Column 1: Brand & Newsletter -->
                 <div class="footer-brand">
                     <img src="assets/images/FB_IMG_1795728005546.png" alt="Share the Love Logo" class="footer-logo">
                     <p>Empowering the children of our community through love, events, and sustainable support.</p>
+
+                    <div class="newsletter">
+                        <h4>Join Our Newsletter</h4>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+                        </form>
+                    </div>
+
                     <div class="social-links">
                         <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
                         <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
@@ -431,10 +444,22 @@
                         <li><a href="#events">Events</a></li>
                         <li><a href="#gallery">Gallery</a></li>
                         <li><a href="#contact">Contact</a></li>
+                        <li><a href="#donate">Donate</a></li>
                     </ul>
                 </div>
 
-                <!-- Column 3: Contact Info -->
+                <!-- Column 3: Get Involved -->
+                <div class="footer-links">
+                    <h4>Get Involved</h4>
+                    <ul>
+                        <li><a href="#contact">Volunteer</a></li>
+                        <li><a href="#contact">Sponsor a Child</a></li>
+                        <li><a href="#events">Host an Event</a></li>
+                        <li><a href="#contact">Partner With Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact -->
                 <div class="footer-contact">
                     <h4>Contact Us</h4>
                     <p><i class="fa-solid fa-location-dot"></i> 123 Community Road, Tembisa, SA</p>
@@ -444,9 +469,13 @@
 
             </div>
 
-            <!-- Bottom Bar: Copyright -->
+            <!-- Bottom Bar -->
             <div class="footer-bottom">
-                <p>&copy; <span id="year"></span> Share the Love Organisation NPC. All rights reserved.</p>
+                <div class="container footer-bottom-flex">
+                    <p>&copy; <span id="year"></span> Share the Love Organisation NPC. All rights reserved.</p>
+                    <p>Designed with <i class="fa-solid fa-heart" style="color: var(--brand-pink);"></i> for our
+                        community.</p>
+                </div>
             </div>
         </footer>
 

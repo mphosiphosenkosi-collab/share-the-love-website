@@ -16,6 +16,16 @@ document.addEventListener("DOMContentLoaded", () => {
             });
         });
     }
+        // --- SCROLL-AWARE NAVIGATION ---
+    const header = document.getElementById('siteHeader');
+
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 50) {
+            header.classList.add('scrolled');
+        } else {
+            header.classList.remove('scrolled');
+        }
+    });
 
         // --- HERO COUNT-UP ANIMATION ---
     const statNumbers = document.querySelectorAll('.stat-number');
