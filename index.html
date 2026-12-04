@@ -197,14 +197,13 @@
             </div>
         </section>
 
-        <!-- DONATION SECTION (Upgraded) -->
+        <!-- DONATION SECTION -->
         <section id="donate" class="section-padding donate-section">
             <div class="container donate-container">
 
                 <!-- Left Side: Emotional Image + Impact Badge -->
                 <div class="donate-visual reveal">
-                    <img src="assets/images/image-1.jpg"
-                        alt="Child smiling">
+                    <img src="assets/images/image-1.jpg" alt="Child smiling">
                     <!-- Floating trust badge -->
                     <div class="donate-badge">
                         <i class="fa-solid fa-shield-heart"></i>
@@ -276,7 +275,7 @@
             </div>
         </section>
 
-        <!-- GALLERY SECTION (Upgraded) -->
+        <!-- GALLERY SECTION -->
         <section id="gallery" class="section-padding gallery-section">
             <div class="container">
 
@@ -332,44 +331,80 @@
         </div>
 
         <!-- CONTACT SECTION -->
+        <!-- CONTACT SECTION (Upgraded) -->
         <section id="contact" class="section-padding contact-section">
             <div class="container contact-container">
-                <div class="contact-info">
-                    <h2>Get in Touch</h2>
-                    <p>Want to volunteer, sponsor an event, or just say hello? We'd love to hear from you.</p>
 
-                    <div class="info-item">
-                        <i class="fa-solid fa-location-dot"></i>
-                        <p>123 Community Road, Tembisa, South Africa</p>
-                    </div>
-                    <div class="info-item">
-                        <i class="fa-solid fa-envelope"></i>
-                        <p>hello@sharethelove.org.za</p>
-                    </div>
-                    <div class="info-item">
-                        <i class="fa-solid fa-phone"></i>
-                        <p>+27 12 345 6789</p>
+                <!-- Left Side: Friendly Intro & Contact Cards -->
+                <div class="contact-info reveal">
+                    <span class="section-tag" style="color: var(--brand-teal);">Let's Connect</span>
+                    <h2>We'd Love to <span class="text-teal">Hear From You</span></h2>
+                    <p class="contact-lead">Whether you want to volunteer, sponsor an event, or just say hello, our door
+                        is always open. Reach out and let's make a difference together.</p>
+
+                    <!-- Contact Cards (Icon + Text) -->
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <div class="contact-icon"
+                                style="background: rgba(26, 158, 158, 0.1); color: var(--brand-teal);">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4>Visit Us</h4>
+                                <p>123 Community Road, Tembisa, South Africa</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon"
+                                style="background: rgba(242, 122, 48, 0.1); color: var(--brand-orange);">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>hello@sharethelove.org.za</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon"
+                                style="background: rgba(123, 75, 159, 0.1); color: var(--brand-purple);">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+27 12 345 6789</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
-                <div class="contact-form">
-                    <!-- NOTE: We will make this form actually work in a later step. For now, it's just the design -->
-                    <form action="#">
-                        <div class="form-group">
-                            <label for="name">Your Name</label>
-                            <input type="text" id="name" placeholder="John Nkale" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email" placeholder="john@example.com" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" rows="4" placeholder="How can we help?" required></textarea>
-                        </div>
-                        <button type="submit" class="btn-primary" style="width: 100%;">Send Message</button>
-                    </form>
+                <!-- Right Side: The Form -->
+                <div class="contact-form-wrapper reveal">
+                    <div class="contact-form">
+                        <h3>Send a Message</h3>
+                        <p class="form-subtitle">We usually respond within 24 hours.</p>
+
+                        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder=" " required>
+                                <label for="name">Your Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder=" " required>
+                                <label for="email">Email Address</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" placeholder=" " rows="4" required></textarea>
+                                <label for="message">How can we help?</label>
+                            </div>
+                            <button type="submit" class="btn-submit">
+                                Send Message <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
                 </div>
+
             </div>
         </section>
 

@@ -472,7 +472,7 @@ ul {
 }
 
 /* =========================================
-   8. ABOUT & EVENTS SECTIONS
+    ABOUT & EVENTS SECTIONS
    ========================================= */
 
 .about-section {
@@ -777,10 +777,6 @@ ul {
 .event-link i {
     font-size: 0.9rem;
 }
-
-/* =========================================
-   9. DONATION, GALLERY, & CONTACT
-   ========================================= */
 
 /* =========================================
    DONATION SECTION (Upgraded)
@@ -1147,79 +1143,186 @@ ul {
     color: var(--brand-pink);
 }
 
-/* --- CONTACT SECTION --- */
+/* =========================================
+   CONTACT SECTION (Upgraded)
+   ========================================= */
 .contact-section {
-    background-color: var(--bg-light);
+    background-color: var(--bg-light); /* Soft grey background */
+    padding: 120px 0;
 }
 
 .contact-container {
     display: flex;
-    gap: 50px;
+    gap: 80px;
+    align-items: center;
 }
 
+/* --- Left Side: Info --- */
 .contact-info {
     flex: 1;
 }
 
-.info-item {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    margin-top: 25px;
-    font-size: 1.1rem;
+.contact-info h2 {
+    font-size: 2.8rem;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+    line-height: 1.2;
 }
 
-/* Style the Font Awesome icons inside the contact info */
-.info-item i {
-    color: var(--brand-teal);
-    font-size: 1.4rem;
-    background-color: rgba(26, 158, 158, 0.1);
-    /* Very light teal background */
-    width: 45px;
-    height: 45px;
+.contact-lead {
+    color: var(--text-light);
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+/* Contact Cards */
+.contact-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateX(10px); /* Slides right on hover */
+}
+
+.contact-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
     display: flex;
     align-items: center;
     justify-content: center;
-    border-radius: 50%;
-    /* Makes it a circle */
+    font-size: 1.4rem;
     flex-shrink: 0;
-    /* Prevents the circle from squishing on small screens */
+}
+
+.contact-card h4 {
+    color: var(--text-dark);
+    margin-bottom: 5px;
+    font-size: 1rem;
+}
+
+.contact-card p {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* --- Right Side: The Form --- */
+.contact-form-wrapper {
+    flex: 1;
 }
 
 .contact-form {
-    flex: 1;
     background: white;
-    padding: 40px;
-    border-radius: 10px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.08);
 }
 
-.form-group {
-    margin-bottom: 20px;
-}
-
-.form-group label {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: bold;
+.contact-form h3 {
+    font-size: 1.8rem;
     color: var(--text-dark);
+    margin-bottom: 10px;
+}
+
+.form-subtitle {
+    color: var(--text-light);
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+}
+
+/* Floating Label Magic */
+.form-group {
+    position: relative;
+    margin-bottom: 25px;
 }
 
 .form-group input,
 .form-group textarea {
     width: 100%;
-    padding: 12px;
-    border: 1px solid #ddd;
-    border-radius: 5px;
+    padding: 15px 15px 15px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
     font-family: inherit;
-    transition: border-color 0.3s;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+    background: transparent; /* Important for floating label */
 }
 
-/* When the user clicks a field, the border turns Teal */
 .form-group input:focus,
 .form-group textarea:focus {
     outline: none;
     border-color: var(--brand-teal);
+}
+
+/* The Label */
+.form-group label {
+    position: absolute;
+    left: 15px;
+    top: 15px;
+    color: #999;
+    font-size: 1rem;
+    pointer-events: none; /* So clicking the label focuses the input */
+    transition: all 0.3s ease;
+    background: white; /* Matches form background */
+    padding: 0 5px;
+}
+
+/* When the input is focused OR has text (placeholder is not empty) */
+.form-group input:focus ~ label,
+.form-group input:not(:placeholder-shown) ~ label,
+.form-group textarea:focus ~ label,
+.form-group textarea:not(:placeholder-shown) ~ label {
+    top: -10px; /* Floats up */
+    font-size: 0.8rem; /* Gets smaller */
+    color: var(--brand-teal);
+    font-weight: bold;
+}
+
+/* Submit Button */
+.btn-submit {
+    width: 100%;
+    background: var(--brand-teal);
+    color: white;
+    padding: 18px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-submit:hover {
+    background: var(--brand-purple);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(123, 75, 159, 0.3);
+}
+
+.btn-submit i {
+    transition: transform 0.3s ease;
+}
+
+.btn-submit:hover i {
+    transform: translateX(5px); /* Paper plane flies right */
 }
 
 /* =========================================
@@ -1376,6 +1479,28 @@ ul {
 
     .event-date {
         left: 20px;
+    }
+
+        /* Fix Contact Section for mobile */
+    .contact-section {
+        padding: 80px 0;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .contact-info h2 {
+        font-size: 2.2rem;
+    }
+
+    .contact-form {
+        padding: 30px;
+    }
+
+    .contact-card:hover {
+        transform: none; /* Disable hover slide on mobile */
     }
 
     .footer-grid {
