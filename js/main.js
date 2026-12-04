@@ -55,6 +55,42 @@ document.addEventListener("DOMContentLoaded", () => {
 
     revealElements.forEach(el => revealObserver.observe(el));
 
+    
+
+        // --- GALLERY LIGHTBOX ---
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.querySelector('.lightbox-img');
+    const lightboxCaption = document.querySelector('.lightbox-caption');
+    const lightboxClose = document.querySelector('.lightbox-close');
+
+    galleryItems.forEach(item => {
+        item.addEventListener('click', () => {
+            // Get the image source and caption from the clicked item
+            const imgSrc = item.querySelector('img').src;
+            const caption = item.getAttribute('data-caption');
+
+            // Set them in the lightbox
+            lightboxImg.src = imgSrc;
+            lightboxCaption.textContent = caption;
+
+            // Show the lightbox
+            lightbox.classList.add('active');
+        });
+    });
+
+    // Close lightbox when clicking the X
+    lightboxClose.addEventListener('click', () => {
+        lightbox.classList.remove('active');
+    });
+
+    // Close lightbox when clicking anywhere on the dark background
+    lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) {
+            lightbox.classList.remove('active');
+        }
+    });
+
         // --- BACK TO TOP BUTTON ---
     const backToTopBtn = document.getElementById('backToTop');
 
