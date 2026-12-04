@@ -17,6 +17,28 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
+        // --- HERO COUNT-UP ANIMATION ---
+    const statNumbers = document.querySelectorAll('.stat-number');
+
+    statNumbers.forEach(stat => {
+        const target = +stat.getAttribute('data-target');
+        const duration = 2000; // 2 seconds
+        const increment = target / (duration / 16); // 60fps
+        let current = 0;
+
+        const updateCounter = () => {
+            current += increment;
+            if (current < target) {
+                stat.textContent = Math.ceil(current);
+                requestAnimationFrame(updateCounter);
+            } else {
+                stat.textContent = target;
+            }
+        };
+
+        updateCounter();
+    });
+
         // --- BACK TO TOP BUTTON ---
     const backToTopBtn = document.getElementById('backToTop');
 

@@ -45,11 +45,42 @@
     <main>
         <!-- The Hero Section -->
         <section class="hero">
-            <div class="hero-content">
-                <h1>Empowering the next Generation</h1>
-                <p> We bring hope, joy, and opportunities to the children of our
-                    community. Through events, donations, and love.</p>
+            <!-- The background image and overlay -->
+            <div class="hero-bg"></div>
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+                <!-- Left side: Text -->
+                <div class="hero-text">
+                    <span class="hero-badge">Share the Love Organisation NPC</span>
+                    <h1>Every Child Deserves a <span class="highlight">Brighter Future</span></h1>
+                    <p>We bring hope, joy, and opportunities to the children of our community through events, donations,
+                        and love.</p>
+                    <div class="hero-buttons">
+                        <a href="#donate" class="btn-primary">Sponsor a Child</a>
+                        <a href="#about" class="btn-secondary">Learn More</a>
+                    </div>
+                </div>
+
+                <!-- Right side: Floating Impact Card -->
+                <div class="hero-card">
+                    <h3>Our Impact So Far</h3>
+                    <div class="impact-stat">
+                        <span class="stat-number" data-target="300">0</span><span class="stat-plus">+</span>
+                        <p>Children Supported</p>
+                    </div>
+                    <div class="impact-stat">
+                        <span class="stat-number" data-target="15">0</span><span class="stat-plus">+</span>
+                        <p>Events Hosted</p>
+                    </div>
+                </div>
             </div>
+
+            <!-- Scroll indicator -->
+            <a href="#about" class="scroll-indicator">
+                <span>Scroll</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
         </section>
 
         <!-- ABOUT SECTION -->
