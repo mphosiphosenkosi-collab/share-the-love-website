@@ -39,6 +39,22 @@ document.addEventListener("DOMContentLoaded", () => {
         updateCounter();
     });
 
+        // --- ABOUT section SCROLL REVEAL ANIMATION ---
+    const revealElements = document.querySelectorAll('.reveal');
+
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target); // Only animate once
+            }
+        });
+    }, {
+        threshold: 0.15 // Triggers when 15% of the element is visible
+    });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
         // --- BACK TO TOP BUTTON ---
     const backToTopBtn = document.getElementById('backToTop');
 
