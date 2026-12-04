@@ -455,7 +455,7 @@ ul {
     height: 500px;
 }
 
-/* The floating "Since 2020" box */
+/* The floating "Since 2024" box */
 .about-accent {
     position: absolute;
     bottom: -20px;
@@ -570,62 +570,152 @@ ul {
     transform: translateY(0);
 }
 
-/* --- EVENTS SECTION --- */
-.events-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 20px;
+/* =========================================
+   EVENTS SECTION 
+   ========================================= */
+.events-section {
+    background-color: var(--bg-light); /* Subtle contrast to the white About section */
+    padding: 100px 0;
 }
 
+.events-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.events-header h2 {
+    font-size: 2.8rem;
+    color: var(--text-dark);
+    margin-bottom: 15px;
+}
+
+/* The Grid */
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px;
+}
+
+/* The Card */
 .event-card {
-    display: flex; /* Puts the date and info side by side */
     background: white;
-    border: 1px solid #eee;
-    border-radius: 10px;
-    overflow: hidden;
-    transition: box-shadow 0.3s;
+    border-radius: 20px;
+    overflow: hidden; /* Ensures the image stays inside the rounded corners */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
 }
 
 .event-card:hover {
-    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transform: translateY(-10px); /* Lifts up on hover */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
 }
 
-/* The colorful date box on the left */
+/* The Image Container */
+.event-image {
+    position: relative;
+    height: 220px;
+}
+
+.event-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Crops image perfectly */
+    transition: transform 0.5s ease;
+}
+
+.event-card:hover .event-image img {
+    transform: scale(1.05); /* Slight zoom on the image when hovering the card */
+}
+
+/* The Floating Date Badge */
 .event-date {
-    background-color: var(--brand-pink);
+    position: absolute;
+    bottom: -20px; /* Hangs off the bottom of the image */
+    left: 30px;
+    background: var(--brand-pink);
     color: white;
-    padding: 20px;
+    width: 70px;
+    height: 70px;
+    border-radius: 15px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    min-width: 100px;
+    box-shadow: 0 5px 15px rgba(232, 74, 138, 0.4);
+    z-index: 2;
 }
 
 .event-date .month {
     font-size: 0.8rem;
+    text-transform: uppercase;
     font-weight: bold;
     letter-spacing: 1px;
 }
 
 .event-date .day {
-    font-size: 2rem;
+    font-size: 1.8rem;
     font-weight: bold;
     line-height: 1;
 }
 
-.event-info {
-    padding: 20px;
+/* The Text Content */
+.event-content {
+    padding: 40px 30px 30px 30px; /* Extra top padding to make room for the date badge */
+    display: flex;
+    flex-direction: column;
+    flex: 1; /* Pushes the link to the bottom */
 }
 
-.event-info h3 {
-    margin-bottom: 10px;
+.event-meta {
+    display: flex;
+    gap: 15px;
+    font-size: 0.85rem;
+    color: var(--text-light);
+    margin-bottom: 15px;
+}
+
+.event-meta span {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.event-meta i {
     color: var(--brand-teal);
 }
 
-.event-info p {
+.event-content h3 {
+    font-size: 1.5rem;
+    color: var(--text-dark);
+    margin-bottom: 10px;
+}
+
+.event-content p {
     color: var(--text-light);
     font-size: 0.95rem;
+    margin-bottom: 20px;
+    flex: 1; /* Takes up available space so the link goes to the bottom */
+}
+
+/* The "Join Us" Link */
+.event-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--brand-teal);
+    font-weight: bold;
+    transition: gap 0.3s ease;
+}
+
+.event-link:hover {
+    gap: 15px; /* The arrow slides to the right on hover */
+    color: var(--brand-pink);
+}
+
+.event-link i {
+    font-size: 0.9rem;
 }
 
 /* =========================================
@@ -915,6 +1005,19 @@ ul {
     .contact-info {
         width: 100%;
         flex: none; /* Remove the flex: 1 behavior on mobile */
+    }
+
+        /* Fix Events Section for mobile */
+    .events-header h2 {
+        font-size: 2.2rem;
+    }
+
+    .events-grid {
+        grid-template-columns: 1fr; /* One column on mobile */
+    }
+
+    .event-date {
+        left: 20px;
     }
 
         .footer-grid {
