@@ -19,7 +19,7 @@ A fully responsive, single-page website template built for a South African NPC f
 
 ## 🛠️ How to Run
 
-1. Clone the repository: `git clone [your-repo-url]`
+1. Clone the repository: `git clone`
 2. Open `index.html` in your browser.
 
 ## 📸 Preview
